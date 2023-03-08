@@ -54,25 +54,28 @@ Vini Mini wilt het volgende bereiken:<br>
 <br>
 <br>
 
-<h4>Oplevering</h4> VANAF HIER NOG AANVULLEN
-We leveren het volgende op:
-
-- Per ouder/verzorger een gepersonaliseerd dagboek met reminders. Elke gebruiker krijgt een eigen dagboek pagina. In dit dagboek staan reminders van welke voedingssupplementen welke dag moeten worden genomen.
+<h4>Oplevering</h4> 
+Ik lever het volgende op:
+<br>
+- Een overzichtspagina met alle producten die Vini Mini aanbied
+<br>
+- Een detailpagina met informatie over het product en de mogelijheid om deze aan je winkelmandje toe te voegen. 
+<br>
 - De huisstijl staat vast en hier houden wij ons aan.
 <br>
 <br>
 
 <h4>Randvoorwaarden</h4>
-Momenteel focussen wij ons op het gepersonaliseerde dagboek. De richtlijnen en voorbeelden hiervoor staan in het verslag van de studenten van de VU. Vini Mini heeft nog andere plannen, maar we werken stap voor stap.
-Deze opdracht willen wij over drie weken afgerond hebben. Ook willen wij een van de userstories hebben afgerond. Dit doen wij individueel, maar ook samen. Deze opdracht zal ongeveer 15-20 uur per week zijn en eventueel meer.
-Ons obstakel is dat wij nog weinig ervaring met coderen hebben.
+Momenteel focus ik mij op de overzichtspagina en detailpagina met informatie uit de gemaakte database van Vini Mini. De richtlijnen en voorbeelden hiervoor staan in het verslag van de studenten van de VU. Vini Mini heeft nog andere plannen, maar ik werk stap voor stap. 
+Deze opdracht is over 2 weken afgerond, maar aangezien meerdere sprints voord de opdrachtgever Vini Mini zal zijn gaat dit nog een aantal weken door. Ik wil in deze weken meerdere userstories afronden en zorgen dat de pagina's  gevuld zijn met informatie uit de database.
+Deze opdracht zal ongeveer 15-20 uur per week zijn en eventueel meer. Mijn obstakel is dat ik nog geen ervaring heb in het werken met databases en ik vind dit nog erg ingewikkeld. Mijn hoofddoel is dus om dit in ieder geval werkend te krijgen deze 2 weken. 
 <br>
 <br>
 
 <h4>Gebruikers van het eindresultaat</h4>
-De doelgroep zijn voornamelijk mensen die klimaatbewust leven en willen bijdragen aan een leefbare wereld voor de nieuwe generatie en de natuur. Leeftijd verschilt tussen jong en oud.
+De doelgroep zijn ouders/verzorgers. Maar ook de kinderen met voedselallergieën. Zij willen dat hun kind geen allergieën krijgen.  De keuze van de doelgroep wordt bepaald op het soort allergie dat hun kind heeft of om allergieën te voorkomen vanuit erfelijkheid. Zij willen zich in de toekomst ook richten op meerdere allergenen en niet alleen op pinda.   
 <br>
 <br>
 
 <h4>Relatie met andere projecten</h4>
-SPATwater heeft geen samenwerkingen met andere partijen.
+Vini Mini heeft een samenwerking met ROC Zuid-Oost.  
