@@ -17,11 +17,10 @@ Opdrachtgever: Vini Mini.
 <h4> Contactgegevens </h4>
 Vini Mini
 <br>
-<br>
 Jozien Boersma
 <br>
+Laurie Lance
 <br>
-Laurie Lancee 
 laurie@vinimini.nl
 <br>
 <br>
