@@ -16,6 +16,8 @@ Opdrachtgever: Vini Mini.
 
 <h4> Contactgegevens </h4>
 Vini Mini
+<br>
+<br>
 Jozien Boersma
 <br>
 <br>
