@@ -2,7 +2,7 @@
 Voor deze sprint is het de bedoeling dat je binnen 2 weken een site oplevert voor de gekozen opdrachtgever. Ik heb ervoor gekozen om bij de opdrachtgever te blijven waar ik eerder mee heb gewerkt, namelijk Vini Mini. Ik heb toen aan een andere userstory gewerkt, maar deze komt pas aan bod in sprint 9. Ik ga daarom in deze sprint werken aan een andere userstory. 
 <br>
 <br>
-<h4> Userstory: 'Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit'</h4>
+<h4> Userstory:</h4> 'Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit'.
 <br>
 <br>
 Vini Mini wilt graag een duidelijk overzicht van hun producten, zodat het duidelijk is voor de klant wat ze aanbieden. Hun producten staan nu niet heel duidelijk aangegeven op de site en niet alles is compleet. De bedoeling is dat het voor de klant heel gemakkelijk gaat zijn om te zien wat Vini Mini allemaal aanbied en er gemakkelijk een aankoop gedaan kan worden. 
