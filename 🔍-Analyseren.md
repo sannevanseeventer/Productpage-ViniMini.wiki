@@ -10,8 +10,11 @@ Vini Mini wilt graag een duidelijk overzicht van hun producten, zodat het duidel
 <h3>Debriefing</h3>
 <h4> Algemene informatie </h4>
 Naam: Sanne van Seeventer
+<br>
 Aanvraag: 06-03-2023
-Oplevering: 17-03-2023, maar loopt nog een aantal weken door. 
+<br>
+Oplevering: 17-03-2023, maar loopt nog een aantal weken door.
+<br>
 Opdrachtgever: Vini Mini.
 
 <h4> Contactgegevens </h4>
