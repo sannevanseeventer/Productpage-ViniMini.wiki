@@ -43,7 +43,9 @@ De aanleiding is onoverzichtelijkheid van de website en uitbreiding van het aant
 <h4>Doelstelling</h4>
 Vini Mini wilt het volgende bereiken:<br>
 - Een overzichtelijke productpagina met duidelijk omschrijving per product.
-- Product informatie en het stappenplan kunnen bekijken, zodat de klant kan beslissen of ze een product willen kopen.  
+<br>
+- Product informatie en het stappenplan kunnen bekijken, zodat de klant kan beslissen of ze een product willen kopen.
+<br>
 - Data beter vergaren om hun producten te kunnen optimaliseren 
 <br>
 <br>
