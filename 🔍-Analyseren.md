@@ -18,7 +18,7 @@ Opdrachtgever: Vini Mini.
 Vini Mini
 Jozien Boersma
 <br>
-<br.
+<br>
 Laurie Lancee 
 laurie@vinimini.nl
 <br>
