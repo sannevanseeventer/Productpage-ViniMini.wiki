@@ -14,16 +14,6 @@ De onderstaande schetsen zijn hieruit gekomen:
 <br>
 <br>
 
-<h3> Ontwerpfase 2 </h3>
-Ik kwam erachter dat ik vast zat met mijn creativiteit met dit concept en dat ik niet tevreden was. Ik heb daarom gekozen om het filtersysteem makkelijk te houden en te filteren op squad.
-<br>
-<br>
-De onderstaande schetsen zijn hieruit gekomen: 
-
-<br>
-
-![SPATwater-23](https://user-images.githubusercontent.com/112857444/225737918-b4e4c68b-1c9e-49dd-8bc0-ad7cb2aa156c.jpg)
-
 
 <br>
 
@@ -35,3 +25,14 @@ De onderstaande schetsen zijn hieruit gekomen:
 <br>
 
 Uiteindelijk is dit het design geworden waarmee ik ben begonnen met bouwen. Deze fase kun je vinden bij de pagina 'bouwen'. 
+
+<h3> Ontwerpfase 2 </h3>
+Ik kwam erachter dat ik vast zat met mijn creativiteit met dit concept en dat ik niet tevreden was. Ik heb daarom gekozen om het filtersysteem makkelijk te houden en te filteren op squad.
+<br>
+<br>
+De onderstaande schetsen zijn hieruit gekomen: 
+
+<br>
+
+![SPATwater-23](https://user-images.githubusercontent.com/112857444/225737918-b4e4c68b-1c9e-49dd-8bc0-ad7cb2aa156c.jpg)
+
