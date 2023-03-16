@@ -1,5 +1,3 @@
-We hebben gewerkt in verschillende branches en het samenwerken verliep soepel. Werken met branches was voor mij nieuw, maar uiteindelijk erg handig. We hadden duidelijke afspraken gemaakt en de communicatie met het team was erg duidelijk. We hebben een paar merge-conflicten gehad. Zelf wist ik niet goed hoe ik dit kon oplossen en raakte ervan in de stress, maar gelukkig had Robin uit ons team erg veel ervaring met Github en kon mij daarbij helpen. De merge-conficten hebben we uiteindelijk kunnen oplossen en ons design is uiteindelijk mooi in elkaar overgelopen.  
+Het integreren van het project heb ik gaande weg bijgehouden door bij veranderingen steeds te pushen naar Github. Dit vergeet ik af en toe als ik erg geconcentreerd bezig ben. Ik heb het project online gezet met Cyclic.sh en heb een werkende automatisch gegenereerde url gekregen. Deze site gebruikt je account van Github om een gekozen repository online te publiceren. Het online zetten verliep soepel en de home en overzichtspagina van Vini Mini staat online.
 
-Wij hebben het project online gezet met Cyclic.sh en hebben een werkende automatisch gegenereerde url gekregen. Het online zetten verliep soepel en de squad page staat online. 
-
-🌐 Klik [hier](https://long-slug-loafers.cyclic.app/) om de squadpage te bekijken.
+🌐 Klik [hier](https://brave-fawn-outfit.cyclic.app/) om de squadpage te bekijken.
