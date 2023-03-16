@@ -1,4 +1,4 @@
-<p>Welkom bij de wiki van de product page va Vini Mini</p>
+<p>Welkom bij de wiki van Productpage-ViniMini!</p>
 <br>
 
 <strong>🚏Vind je weg door het proces</strong>
