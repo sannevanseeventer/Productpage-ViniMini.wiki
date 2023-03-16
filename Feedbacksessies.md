@@ -5,7 +5,7 @@ Omdat deze sprint maar 2 weken duurde heb ik maar 1 code & design review gedaan 
 Zie onderstaand de issue waar dit over gaat:
 <br>
 <br>
-Classes als nav-list, nav-item, nav-link kunnen allemaal aangespronken door gerichte css.
+Classes als nav-list, nav-item, nav-link kunnen allemaal aangesproken door gerichte css.
 
 Inplaats van:
 
