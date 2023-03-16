@@ -1,3 +1,3 @@
 Het integreren van het project heb ik gaande weg bijgehouden door bij veranderingen steeds te pushen naar Github. Dit vergeet ik af en toe als ik erg geconcentreerd bezig ben. Ik heb het project online gezet met Cyclic.sh en heb een werkende automatisch gegenereerde url gekregen. Deze site gebruikt je account van Github om een gekozen repository online te publiceren. Het online zetten verliep soepel en de home en overzichtspagina van Vini Mini staat online.
 
-🌐 Klik [hier](https://brave-fawn-outfit.cyclic.app/) om de squadpage te bekijken.
+🌐 Klik [hier](https://brave-fawn-outfit.cyclic.app/) om de site van Vini Mini te bekijken.
