@@ -1,7 +1,7 @@
 
 <h3> Bouwfase 1 </h3>
 
-Ik was iets te snel begonnen met bouwen en had een eigen map aangemaakt op mijn laptop om eerst zelf even de oefenen met het installeren van Node en Express. Omdat ik niet meer goed wist hoe dit nou moest kreeg ik het in de eerste instantie niet voor elkaar om het mapje node_modules te installeren. Uiteindelijk kregen wij woensdag hier een duidelijke uitleg over en is het uiteindelijk gelukt om het te installeren. Ik was gewoon iets te snel begonnen. Hierdoor had ik wel al de basis van de navigatiebalk gemaakt met CSS en JS en dit scheelde mij later werk.
+Ik was iets te snel begonnen met bouwen en had een eigen map aangemaakt op mijn laptop om eerst zelf even te oefenen met het installeren van Node en Express. Omdat ik niet meer goed wist hoe dit nou moest kreeg ik het in de eerste instantie niet voor elkaar om het mapje node_modules te installeren. Uiteindelijk kregen wij woensdag hier een duidelijke uitleg over en is het uiteindelijk gelukt om het te installeren. Ik was gewoon iets te snel begonnen. Hierdoor had ik wel al de basis van de navigatiebalk gemaakt met CSS en JS en dit scheelde mij later werk.
 
 Ik heb uiteindelijk server-side-rendering geforkt en in deze nieuwe map npm init en npm install uitgevoerd. Het is gelukt om met het voorbeeld de database van Vini Mini te linken in index.js.
 
