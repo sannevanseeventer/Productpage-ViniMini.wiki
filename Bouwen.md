@@ -46,28 +46,6 @@ Het is mij uiteindelijk niet gelukt om te linken naar een bepaald product. Bij n
 
 <br>
 
-<h3> Bouwfase 2 </h3>
-Bij bouwfase twee is uiteindelijk mijn gemaakte design uitgekozen en hebben we met het team issues ingeschoten van de verbeterpunten. Uiteindelijk hebben we de kaarten van een medestudent uit het team toegevoegd aan mijn gemaakte design en dit is zeker een toffe toevoeging geweest. We hebben de issues verdeeld en iedereen heeft een taak op zich genomen. Uiteindelijk is het gelukt om de geselecteerde squad actief te krijgen met onderstaande code. 
-
-<h4>Code active links</h4>
-
-```html
-                 <!-- bij filter animatie: als de slug 'squad-a-2022' wordt gebruikt krijgt 'Squad A' een active class toegewezen en blijft deze wit-->
-                    <a class="A<% if (squad.slug === 'squad-a-2022') { %> active<% };%>"
-                      href="/?squad=squad-a-2022#cards">Squad A</a>
-                  </li>
-                  <li>
-                    <a class="B<% if (squad.slug === 'squad-b-2022') { %> active<% };%>"
-                      href="/?squad=squad-b-2022#cards">Squad B</a>
-                  </li>
-                  <li>
-                    <a class="C<% if (squad.slug === 'squat-c-2022') { %> active<% };%>"
-                      href="/?squad=squat-c-2022#cards">Squad C</a>
-                  </li>
-```
-
-<br>
-
 <h4> Comments Node.js </h4>
 
 ```js
