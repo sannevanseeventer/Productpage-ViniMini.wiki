@@ -6,7 +6,10 @@ De onderstaande schetsen zijn hieruit gekomen:
 
 <br>
 
-![schets-13](https://user-images.githubusercontent.com/112857444/221032952-f01e0476-73bc-43db-b3b8-f835ce8ba04b.png)
+![SPATwater-21](https://user-images.githubusercontent.com/112857444/225738158-e9aa13b5-242b-4249-b7da-47c71aef41bc.png)
+
+
+![SPATwater-20](https://user-images.githubusercontent.com/112857444/225737828-f01bcaf8-2365-40f8-919f-c721778c35b3.jpg)
 
 <br>
 <br>
@@ -19,13 +22,15 @@ De onderstaande schetsen zijn hieruit gekomen:
 
 <br>
 
-![scgrt-16](https://user-images.githubusercontent.com/112857444/221035297-5a7ab624-7529-46bb-b4f1-364c1f79c18c.jpg)
+![SPATwater-23](https://user-images.githubusercontent.com/112857444/225737918-b4e4c68b-1c9e-49dd-8bc0-ad7cb2aa156c.jpg)
+
 
 <br>
 
 <h4> Breakdown schets </h4>
 
-![carr-17](https://user-images.githubusercontent.com/112857444/221035399-e0152805-ce89-45e7-ad07-32f8b1b750ed.jpg)
+![SPATwater-24](https://user-images.githubusercontent.com/112857444/225738211-4831e0e6-73e9-44a6-a80e-5e2c5493d105.jpg)
+
 
 <br>
 
