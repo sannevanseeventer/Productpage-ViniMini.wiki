@@ -8,23 +8,25 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
 <br>
 
 ```html
-   <!-- Onderstaande regel geeft aan dat voor elke member van de squad de  class .card van toepassing is  -->
-        <% squad.members.forEach(member=> { %>
-          <div class="card">
-            <!-- Op het kaartje wordt bij onderstaande url + de ingevulde GithubHandle de avatar laten zien die in Whois is ingevuld.   -->
-            <a href="<%= " https://github.com/" + member.gitHubHandle %>" target="_blank">
-              <!-- Als de avatar is ingesteld wordt onderstaande  avatar + naam van member laten zien -->
-              <% if (member.avatar) { %>
-                <img src="<%= member.avatar %>" alt="De avatar van <%= member.name %>" />
-                <!-- Als de avatar niet is ingesteld wordt onderstaande placeholder laten zien -->
-                <% }else{ %>
-                  <img src="/img/placeholder.jpeg" alt="Placeholder avatar" />
-                  <% } %>
-                    <h2 class="name__card">
-                      <%= member.name %>
-                        <!-- <%= member.prefix %> -->
-                        <%= member.surname %>
-                    </h2>
+                    <!-- dit zorgt ervoor dat je plaatjes uit de database krijgt, ook als er geen plaatje is ingevoerd -->
+                        <% if(product.plaatjes.length) { %>
+                            <a href="/detail/?detailSlug=<%= product.slug %>"><img src="<%= product.plaatjes[0].url %>"
+                                    alt="plaatje" class="plaat" /></a>
+                            <!-- Als er bij een product geen url naar een plaatje is, laat dan deze placeholder image zien-->
+                            <% }else{ %>
+                                <img src="/img/placeholder.png" alt="Placeholder pinda" class="plaat" />
+                                <% } %>
+
+                                    <div class="product-data">
+                                        <h3 class="product-name">
+                                            <!-- laat de product titel zien op de pagina-->
+                                            <%= product.titel %>
+                                        </h3>
+                                        <span class="product-price">
+                                            <!-- laat de prijs zien op de pagina-->
+                                            € <%= product.prijs %>
+                                        </span>
+                                    </div>
 ```
 
 <br>
