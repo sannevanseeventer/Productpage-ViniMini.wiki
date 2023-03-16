@@ -7,8 +7,11 @@ Voor deze sprint is het de bedoeling dat je binnen 2 weken een site oplevert voo
 <br>
 Vini Mini wilt graag een duidelijk overzicht van hun producten, zodat het duidelijk is voor de klant wat ze aanbieden. Hun producten staan nu niet heel duidelijk aangegeven op de site en niet alles is compleet. De bedoeling is dat het voor de klant heel gemakkelijk gaat zijn om te zien wat Vini Mini allemaal aanbied en er gemakkelijk een aankoop gedaan kan worden. 
 
-<h3> Miro-Board </h3>
+<h4> Miro-Board </h4>
 Op de eerste dag van de nieuwe sprint zijn we met het team van Vini Mini bij elkaar gekomen om de userstories te bespreken en te kijken naar relevant studentenwerk van de vorige sprint. We hebben hiervoor screenshots geplaatst in een miro-board en hebben nu een mooi overzicht van het werk waar we verder mee kunnen gaan. Hieronder een screenshot van ons miro-board:
+
+<br>
+<br>
 
 <img width="530" alt="Schermafbeelding 2023-03-16 om 21 19 17" src="https://user-images.githubusercontent.com/112857444/225743679-172e831b-f7a6-4829-b923-d874173b9584.png">
 
