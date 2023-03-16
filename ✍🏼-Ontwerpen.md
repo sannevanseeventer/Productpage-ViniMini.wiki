@@ -1,5 +1,5 @@
 <h3> Ontwerpfase 1 </h3>
-In de eerste ontwerpfase hebben wij met het team verschillende filtersystemen en ideeën voor de squadpage bedacht. Elk teamlid koos uiteindelijk een onderwerp uit en ging hier mee aan de slag met schetsen. Mijn eerste keuze was een filtersysteem op tijd van binnenkomst van de studenten. 
+In de eerste ontwerpfase heb ik een simpele productpagina geschetst met een duidelijk overzicht van alle producten die Vini Mini op dit moment heeft. Ik wilde een overzichtelijk pagina met niet teveel toeters en bellen en heb het daarom simpel gehouden. 
 <br>
 <br>
 De onderstaande schetsen zijn hieruit gekomen: 
@@ -12,10 +12,6 @@ De onderstaande schetsen zijn hieruit gekomen:
 ![SPATwater-20](https://user-images.githubusercontent.com/112857444/225737828-f01bcaf8-2365-40f8-919f-c721778c35b3.jpg)
 
 <br>
-<br>
-
-
-<br>
 
 <h4> Breakdown schets </h4>
 
@@ -24,14 +20,13 @@ De onderstaande schetsen zijn hieruit gekomen:
 
 <br>
 
-Uiteindelijk is dit het design geworden waarmee ik ben begonnen met bouwen. Deze fase kun je vinden bij de pagina 'bouwen'. 
+Uiteindelijk is dit het design geworden waarmee ik ben begonnen met bouwen. Deze fase kun je vinden bij de pagina 'bouwen'. Ik ben nog niet helemaal tevreden over de pagina, omdat ik het toch een tikkeltje saai vind. In de volgende weken ga ik andere opties onderzoeken om de pagina iets mooier te maken. 
 
 <h3> Ontwerpfase 2 </h3>
-Ik kwam erachter dat ik vast zat met mijn creativiteit met dit concept en dat ik niet tevreden was. Ik heb daarom gekozen om het filtersysteem makkelijk te houden en te filteren op squad.
+Omdat het niet lukte om een detailpagina te maken vanuit de database vond ik de gemaakte pagina een beetje weinig in twee weken weken tijd. Ik heb daarom een snelle schets gemaakt van de homepage en heb deze uiteindelijk gebouwd. Op deze pagina kom je terecht als je naar de website van Vini Mini gaat. 
 <br>
 <br>
-De onderstaande schetsen zijn hieruit gekomen: 
-
+De onderstaande schets is hieruit gekomen: 
 <br>
 
 ![SPATwater-23](https://user-images.githubusercontent.com/112857444/225737918-b4e4c68b-1c9e-49dd-8bc0-ad7cb2aa156c.jpg)
