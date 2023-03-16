@@ -5,6 +5,25 @@ Ik was iets te snel begonnen met bouwen en had een eigen map aangemaakt op mijn 
 
 Ik heb uiteindelijk server-side-rendering geforkt en in deze nieuwe map npm init en npm install uitgevoerd. Het is gelukt om met het voorbeeld de database van Vini Mini te linken in index.js.
 
+Onderstaand een codevoorbeeld van de Javascript van het menu (client-side):
+
+```js
+
+/*===== MENU SHOW =====*/
+if(navToggle){
+    navToggle.addEventListener('click', () =>{
+        navMenu.classList.add('show-menu')
+    })
+}
+
+/*===== MENU HIDE =====*/
+if(navClose){
+    navClose.addEventListener('click', () =>{
+        navMenu.classList.remove('show-menu')
+    })
+}
+```
+
 <br>
 
 <h4> Code productpagina</h4>
@@ -46,7 +65,7 @@ Het is mij uiteindelijk niet gelukt om te linken naar een bepaald product. Bij n
 
 <br>
 
-<h4> Comments Node.js </h4>
+<h4> Comments Node.js (server-side)</h4>
 
 ```js
 
