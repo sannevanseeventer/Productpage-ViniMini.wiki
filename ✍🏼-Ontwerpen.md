@@ -31,3 +31,12 @@ De onderstaande schets is hieruit gekomen:
 
 ![SPATwater-23](https://user-images.githubusercontent.com/112857444/225737918-b4e4c68b-1c9e-49dd-8bc0-ad7cb2aa156c.jpg)
 
+<h4> Wireflow </h4>
+Hieronder een kleine minimale wireflow van de 3 schermen die ik tot nu toe heb. Ook heb ik wat opmerkingen erbij geschreven over dynamische en statische objecten in mijn ontwerp en welke delen in opsplits in partials. 
+
+<br>
+<br>
+
+![SPATwater-25 2](https://user-images.githubusercontent.com/112857444/225760172-5f9ba894-9a32-4c5c-b79c-63d2e8046df8.png)
+
+
