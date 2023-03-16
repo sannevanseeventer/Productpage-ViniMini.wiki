@@ -72,22 +72,23 @@ Bij bouwfase twee is uiteindelijk mijn gemaakte design uitgekozen en hebben we m
 
 ```js
 
-// Stel in hoe we express gebruiken
-app.set('view engine', 'ejs') // verwijst naar de htmlcode
-app.set('views', './views') // verwijst naar de footer, header en de index
-app.use(express.static('public')) // verwijst naar alle zichtbare onderdelen in de public map
-
-// Maakt een route voor de index, get = informate die je terugkrijgt vanuit de database
-app.get('/', (request, response) => { // Dit zorg ervoor dat je de informatie ontvangt. Je vraagt en krijgteen antwoord terug
-  console.log(request.query.squad) // test met de onderstaande slug squad-a-2022
-
-  let slug = request.query.squad || 'squad-a-2022' // Deze squad is standaard zichtbaar bij een request
-  let orderBy = request.query.orderBy || 'name' // Voor als je wilt sorteren op naam ipv op squad
-  let squadUrl = url + slug + '?orderBy=' + orderBy + '&direction=ASC' // bovenstaande url regel 4 + slug + orderby + volgorde voor naar achter
-
-  fetchJson(squadUrl).then((data) => { // bij gebruik url -> zie je data -> vervolgens response met de index +  data
-    response.render('index', data)
+// Overzichtspagina
+app.get('/producten', (request, response) => {
+    let orderBy = request.query.orderBy || 'titel' // sorteren op titel
+    let productenUrl = url + '/producten' + '?orderBy=' + orderBy + '&direction=ASC' // 'mij-eerste-ei' als eerste tonen ipv 'pinda-presentje'
+    
+    fetchJson(productenUrl).then((data) => {
+      response.render('producten', data)
+    })
   })
 
+  // Detail pagina -> nog niet gelukt om te laten zien
+app.get('/detail', (request, response) => {
+  let slug = request.query.detailSlug || 'titel'
+  let detailUrl = url + '/producten/' + slug
+  fetchJson(detailUrl).then((data) => {
+    // console.log(data)
+    response.render('detail', data)
+  })
 })
 ```
