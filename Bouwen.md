@@ -1,11 +1,17 @@
 
 <h3> Bouwfase 1 </h3>
-Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd uitgelegd in de les en heb ik comments neergezet bij de gebruikte Node code om dit beter te begrijpen. Ik heb npm install uitgevoerd en gezorgd dat de mappenstructuur overeen kwam met het voorbeeld. Het is gelukt om het voorbeeld van de squadpage op een localhost te krijgen. Vanuit hier ben ik verder gaan bouwen en heb ik mijn design geprobeerd door te voeren. 
+
+Ik was iets te snel begonnen met bouwen en had een eigen map aangemaakt op mijn laptop om eerst zelf even de oefenen met het installeren van Node en Express. Omdat ik niet meer goed wist hoe dit nou moest kreeg ik het in de eerste instantie niet voor elkaar om het mapje node_modules te installeren. Uiteindelijk kregen wij woensdag hier een duidelijke uitleg over en is het uiteindelijk gelukt om het te installeren. Ik was gewoon iets te snel begonnen. Hierdoor had ik wel al de basis van de navigatiebalk gemaakt met CSS en JS en dit scheelde mij later werk.
+
+Ik heb uiteindelijk server-side-rendering geforkt en in deze nieuwe map npm init en npm install uitgevoerd. Het is gelukt om met het voorbeeld de database van Vini Mini te linken in index.js.
 
 <br>
 
-<h4> Code cards</h4>
+<h4> Code productpagina</h4>
 <br>
+
+Ik kreeg steeds een error in de terminal waardoor de plaatjes niet zichtbaar werden in mijn design. Ik begreep hier niks van en had echt alles al geprobeerd. Uiteindelijk hebben studenten uit het tweede leerjaar mij hierbij kunnen helpen, ondanks dat dit voor hun ook een hersenkraker bleek. Omdat de in de database bij sommige producten geen URL naar een plaatje was ingevoerd, kreeg ik bij alle plaatje een null melding door.
+Door onderstaande code is dit nu uiteindelijk opgelost: 
 
 ```html
                     <!-- dit zorgt ervoor dat je plaatjes uit de database krijgt, ook als er geen plaatje is ingevoerd -->
@@ -31,20 +37,14 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
 
 <br>
 
-<h4> Code tekstanimatie </h4>
+<h4> Error Detailpagina </h4>
+<br>
+Het is mij uiteindelijk niet gelukt om te linken naar een bepaald product. Bij navragen bleek dit waarschijnlijk een probleem te zijn in de database, omdat deze niet bestond. Er was een ingewikkelde manier om het alsnog voor elkaar te krijgen, maar dit is mij helaas niet gelukt. Onderstaand de error die nog opgelost moet worden in de volgende print:
+<br>
 <br>
 
-```html
-<ul>
-        <li><a class="A" href="/?squad=squad-a-2022">Squad A</a></li>
-        <li><a class="B" href="/?squad=squad-b-2022">Squad B</a></li>
-        <li><a class="C" href="/?squad=squat-c-2022">Squad C</a></li>
-        <li><a class="A" href="/?squad=squad-a-2022">Squad A</a></li>
-        <li><a class="B" href="/?squad=squad-b-2022">Squad B</a></li>
-        <li><a class="C" href="/?squad=squat-c-2022">Squad C</a></li>
-      </ul>
-    </div>
-```
+<img width="1023" alt="Schermafbeelding 2023-03-16 om 21 37 56" src="https://user-images.githubusercontent.com/112857444/225747523-f3e7bf0c-7053-4ef5-9cf1-e9dd328aa0d8.png">
+
 
 <br>
 
