@@ -5,7 +5,7 @@ Ik was iets te snel begonnen met bouwen en had een eigen map aangemaakt op mijn 
 
 Ik heb uiteindelijk server-side-rendering geforkt en in deze nieuwe map npm init en npm install uitgevoerd. Het is gelukt om met het voorbeeld de database van Vini Mini te linken in index.js.
 
-<h4> Code JS van de navigatie (client-side):
+<h4> Code JS van de navigatie (client-side):</h4>
 
 ```js
 
