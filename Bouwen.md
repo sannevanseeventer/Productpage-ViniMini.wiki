@@ -8,7 +8,6 @@ Ik heb uiteindelijk server-side-rendering geforkt en in deze nieuwe map npm init
 <br>
 
 <h4> Code productpagina</h4>
-<br>
 
 Ik kreeg steeds een error in de terminal waardoor de plaatjes niet zichtbaar werden in mijn design. Ik begreep hier niks van en had echt alles al geprobeerd. Uiteindelijk hebben studenten uit het tweede leerjaar mij hierbij kunnen helpen, ondanks dat dit voor hun ook een hersenkraker bleek. Omdat de in de database bij sommige producten geen URL naar een plaatje was ingevoerd, kreeg ik bij alle plaatje een null melding door.
 Door onderstaande code is dit nu uiteindelijk opgelost: 
@@ -38,7 +37,6 @@ Door onderstaande code is dit nu uiteindelijk opgelost:
 <br>
 
 <h4> Error Detailpagina </h4>
-<br>
 Het is mij uiteindelijk niet gelukt om te linken naar een bepaald product. Bij navragen bleek dit waarschijnlijk een probleem te zijn in de database, omdat deze niet bestond. Er was een ingewikkelde manier om het alsnog voor elkaar te krijgen, maar dit is mij helaas niet gelukt. Onderstaand de error die nog opgelost moet worden in de volgende print:
 <br>
 <br>
