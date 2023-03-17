@@ -3,7 +3,7 @@
 
 <strong>🚏Vind je weg door het proces</strong>
 <ul>
-<li><a href="#Analyseren">  Analyseren</a></li>  
+<li><a href="#Analyseren"> 🔍 Analyseren</a></li>  
 <li><a href="#Ontwerpen"> ✍🏼 Ontwerpen</a></li>  
 <li><a href="#Bouwen"> 🛠 Bouwen</a></li>  
 <li><a href="#Integreren"> 📲 Integreren</a></li> 
