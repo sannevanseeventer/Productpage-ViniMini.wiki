@@ -3,11 +3,11 @@
 
 <strong>🚏Vind je weg door het proces</strong>
 <ul>
-<a href="#Analyseren"> 🔍 Analyseren</a> 
-<a href="#Ontwerpen"> ✍🏼 Ontwerpen</a>
-<a href="#Bouwen"> 🛠 Bouwen</a>
-<a href="#Integreren"> 📲 Integreren</a>
-<a href="#Testen"> 🖲 Testen</a>
+<a href="#Analyseren"> 🔍 Analyseren</a> <br>
+<a href="#Ontwerpen"> ✍🏼 Ontwerpen</a> <br>
+<a href="#Bouwen"> 🛠 Bouwen</a> <br>
+<a href="#Integreren"> 📲 Integreren</a> <br>
+<a href="#Testen"> 🖲 Testen</a> <br>
 <a href="#Feedbacksessies"> ✅ Feedbacksessies</a>
 </ul>
 
