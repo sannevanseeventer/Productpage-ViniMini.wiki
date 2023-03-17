@@ -3,7 +3,7 @@
 
 <strong>🚏Vind je weg door het proces</strong>
 <ul>
-[analyseren](https://github.com/sannevanseeventer/Productpage-ViniMini/wiki/%F0%9F%94%8D-Analyseren))
+<li><a href="#Analyseren">  Analyseren</a></li>  
 <li><a href="#Ontwerpen"> ✍🏼 Ontwerpen</a></li>  
 <li><a href="#Bouwen"> 🛠 Bouwen</a></li>  
 <li><a href="#Integreren"> 📲 Integreren</a></li> 
