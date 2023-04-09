@@ -89,3 +89,10 @@ app.get('/detail', (request, response) => {
   })
 })
 ```
+
+<h4> ChatGPT </h4>
+Ik had ChatGPT gevraagd naar een bepaalde error en wat deze betekende: 
+
+<br>
+
+<img width="986" alt="Schermafbeelding 2023-04-09 om 14 28 16" src="https://user-images.githubusercontent.com/112857444/230772587-4ed0bc8f-479b-47f0-8ba9-7f8dc08e0b83.png">
