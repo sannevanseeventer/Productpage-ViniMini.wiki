@@ -91,6 +91,9 @@ app.get('/detail', (request, response) => {
 ```
 
 <h4> ChatGPT </h4>
+
+<br>
+
 Ik had ChatGPT gevraagd naar een bepaalde error en wat deze betekende: 
 
 <br>
