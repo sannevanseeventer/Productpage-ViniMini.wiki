@@ -90,6 +90,8 @@ app.get('/detail', (request, response) => {
 })
 ```
 
+<br>
+
 <h4> ChatGPT </h4>
 
 <br>
