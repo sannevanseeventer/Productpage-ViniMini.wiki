@@ -94,7 +94,7 @@ app.get('/detail', (request, response) => {
 
 <br>
 
-Ik heb ChatGPT gevraagd naar een bepaalde error en wat deze betekende: 
+Ik heb voor het eerst ChatGPT gebruikt om een bepaalde error te ontcijferen. Hieronder een screenshot van het antwoord vanuit ChatGPT.  
 
 <br>
 
